@@ -71,7 +71,7 @@ def fetch_x_post(status_id: str) -> dict:
     """通过 FxTwitter 公开 API 读取帖子。返回 {text, author, likes, ...}"""
     req = urllib.request.Request(
         f"https://api.fxtwitter.com/2/status/{status_id}",
-        headers={"User-Agent": "ai-deal-checker/0.1 (+https://github.com/38359373)"},
+        headers={"User-Agent": "ai-deal-checker/0.1"},
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
         data = json.loads(resp.read().decode("utf-8"))
