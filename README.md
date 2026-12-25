@@ -40,6 +40,9 @@ python3 dealcheck.py --json https://x.com/<user>/status/<id>
 
 `examples/cases.json` 是案例库，每条都对过官方来源，例如：
 
+- **ChatGPT Business 首月 $0**（2026-12-25）：优惠码当天真实可用，但不是人人可领的官方圣诞福利；绑卡自动续费 $25/席/月，领完立刻取消可能失去剩余优惠时间。
+- **edu.kg 教育邮箱领 Azure 学生版**（2026-12-24）：邮箱能收验证码，不等于能过学生认证，微软认学校域名名单不认后缀。
+- **Laurea 教育邮箱解锁 GitHub 教育优惠**（2026-12-24）：学校是真的，捷径是假的；GitHub 要在读证明，开放课程报名还卡在芬兰强认证。
 - **Grok Ultra 免费 6 个月**（2026-12-24）：标题把 Grok for Builders 的免费 Ultra
   和 Grok for Startups 额度的 6 个月过期时长拼在了一起；GrokBot 实际只有 7 天试用。
 - **Claude 半年赚 51 万美元**（2026-12-23）：营收冒充利润，周期约 8 个月非半年。
